@@ -1,0 +1,275 @@
+@charset "utf-8";
+
+/* FONT */
+@font-face {
+    font-family: Raleway-Regular;
+    src: url("../Fonts/Raleway-Regular.ttf");
+}
+
+@font-face {
+    font-family: Raleway-Bold;
+    src: url("../Fonts/Raleway-Bold.ttf");
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Raleway-Regular, Arial, sans-serif;
+    font-size: 16px;
+    line-height: 30px;
+    color: #777777;
+    background: #ffffff;
+}
+
+/* HEADER */
+.navbar {
+    padding: 35px 0;
+}
+
+.logo {
+    width: 160px;
+}
+
+.navbar-light .navbar-nav .nav-link {
+    color: #272727;
+    font-size: 12px;
+    padding: 12px 15px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.navbar-light .navbar-nav .nav-link:hover,
+.navbar-light .navbar-nav .active .nav-link {
+    color: #ffffff;
+    background-color: #ff3c41;
+    font-family: Raleway-Bold;
+}
+
+.dropdown-menu {
+    border-radius: 0;
+    border: none;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+.dropdown-item {
+    font-size: 13px;
+    padding: 8px 18px;
+}
+
+.dropdown-item:hover {
+    background: #ff3c41;
+    color: #ffffff;
+}
+
+/* SLIDER */
+.slider-area {
+    padding-bottom: 20px;
+}
+
+.carousel-inner img {
+    width: 100%;
+    height: auto;
+}
+
+.carousel-indicators li {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+/* TITLE */
+.title {
+    text-align: center;
+    padding: 55px 0 30px 0;
+}
+
+.title h2 {
+    font-family: Raleway-Bold;
+    font-size: 40px;
+    color: #1b1b1b;
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+/* ABOUT */
+.about-area {
+    padding-bottom: 20px;
+}
+
+.about-img img {
+    width: 100%;
+    display: block;
+}
+
+.about-content h3 {
+    font-family: Raleway-Bold;
+    font-size: 26px;
+    color: #3c3c3c;
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    font-size: 15px;
+    color: #777777;
+    margin-bottom: 18px;
+}
+
+.btn-read {
+    display: inline-block;
+    background: transparent;
+    border: 3px solid #76daff;
+    font-size: 12px;
+    font-family: Raleway-Bold;
+    color: #3c3c3c;
+    padding: 6px 18px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-read:hover {
+    background: #76daff;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* LINE */
+.line {
+    height: 1px;
+    background: #eeeeee;
+    margin: 50px 0;
+}
+
+/* SERVICES */
+.services-area {
+    padding-bottom: 40px;
+}
+
+.service-box {
+    margin-bottom: 25px;
+}
+
+.service-icon {
+    text-align: center;
+}
+
+.service-icon i {
+    font-size: 42px;
+    color: #76daff;
+    margin-top: 8px;
+}
+
+.service-content h4 {
+    font-family: Raleway-Bold;
+    font-size: 20px;
+    color: #222222;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.service-content p {
+    font-size: 15px;
+    color: #777777;
+}
+
+/* PORTFOLIO */
+.portfolio-area {
+    padding-bottom: 50px;
+    background: #fafafa;
+}
+
+.portfolio-item {
+    margin-bottom: 25px;
+}
+
+.portfolio-item img {
+    width: 100%;
+    display: block;
+    transition: 0.3s;
+}
+
+.portfolio-item img:hover {
+    transform: scale(1.03);
+}
+
+/* CONTACT */
+.contact-area {
+    padding-bottom: 60px;
+}
+
+.contact-area .form-control {
+    margin-bottom: 15px;
+    border-radius: 0;
+    height: 45px;
+    box-shadow: none;
+}
+
+.contact-area textarea.form-control {
+    height: auto;
+}
+
+.btn-send {
+    background: #ff3c41;
+    color: #ffffff;
+    border: none;
+    padding: 10px 25px;
+    font-size: 13px;
+    font-family: Raleway-Bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-send:hover {
+    background: #222222;
+}
+
+/* FOOTER */
+footer {
+    background: #222222;
+    color: #ffffff;
+    text-align: center;
+    padding: 18px 0;
+}
+
+footer p {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media screen and (max-width: 992px) {
+    .about-content {
+        margin-top: 30px;
+        text-align: center;
+    }
+
+    .service-icon,
+    .service-content {
+        text-align: center;
+    }
+}
+
+@media screen and (max-width: 700px) {
+    .navbar {
+        padding: 20px 0;
+    }
+
+    .logo {
+        width: 130px;
+    }
+
+    .about-img {
+        display: none;
+    }
+
+    .title h2 {
+        font-size: 32px;
+    }
+
+    .navbar-light .navbar-nav .nav-link {
+        text-align: center;
+    }
+}
